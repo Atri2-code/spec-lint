@@ -1,0 +1,10 @@
+target/
+project/target/
+project/project/
+*.class
+.bsp/
+.bloop/
+.metals/
+.vscode/
+*.swp
+.DS_Store

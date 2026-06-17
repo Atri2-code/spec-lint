@@ -1,0 +1,14 @@
+# Example pin mapping specification authored by a silicon engineer.
+# This is the kind of document spec-lint validates against the schema
+# defined in examples/pin-mapping-schema-v1.json before it goes to review.
+
+component_name: GPIO_BANK_A
+pin_count: 32
+voltage_domain: VDD_1V8
+is_differential: false
+description: >
+  General purpose IO bank A, routed to the south side of the die.
+  Shared with debug UART during bring-up; debug mux disabled in
+  production fuse configuration.
+owner: silicon-design-team-3
+last_reviewed: "2026-04-12"

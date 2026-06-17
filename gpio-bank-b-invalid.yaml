@@ -1,0 +1,7 @@
+# Intentionally invalid example: missing required field, bad enum value,
+# and an out-of-range pin count, to demonstrate spec-lint's error output.
+
+component_name: gpio_bank_b
+pin_count: 9000
+voltage_domain: VDD_12V
+is_differential: true
